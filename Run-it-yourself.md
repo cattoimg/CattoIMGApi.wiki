@@ -10,7 +10,7 @@
 After you have opened the file and it's fully loaded, enter YOUR MySQL creds. If you haven't put the SQL stuff in MySQL, heres the SQL stuff:
 
 ```sql
-CREATE DATABASE [IF NOT EXISTS] cattov2;
+CREATE DATABASE IF NOT EXISTS cattov2;
 
 CREATE TABLE `uploadData` (
   `UploadID` varchar(255) NOT NULL,
