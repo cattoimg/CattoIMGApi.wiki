@@ -12,13 +12,12 @@ After you have opened the file and it's fully loaded, enter YOUR MySQL creds. If
 ```sql
 CREATE DATABASE IF NOT EXISTS cattov2;
 
-CREATE TABLE `uploadData` (
-  `UploadID` varchar(255) NOT NULL,
-  `UserID` bigint(20) NOT NULL,
-  `OriginalLink` varchar(300) NOT NULL,
-  `UploadedBy` varchar(300) NOT NULL,
-  `UploadedAt` datetime NOT NULL DEFAULT current_timestamp()
+CREATE TABLE `userData` (
+  `username` varchar(90) NOT NULL,
+  `rankId` tinyint(10) NOT NULL DEFAULT 0,
+  `bio` varchar(250) NOT NULL DEFAULT 'None set!'
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4;
+
 ```
 
 * After you have done that do the following on the top bar, Build ---> Build solution. If you have done that go to the CattoIMG folder and go to /bin/Debug/netx.x/ and click "CattoIMGApi.exe". <br> You can also just click "Run" to debug it.
